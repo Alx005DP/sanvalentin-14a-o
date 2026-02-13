@@ -1,0 +1,167 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    list-style: none;
+    font-family: "sf";
+}
+
+@font-face {
+    font-family: "sf";
+    src: url("fonts/SFPRODISPLAYMEDIUM.OTF");
+}
+
+:root {
+--thistle: #cdb4dbff;
+--pastel-petal: #ffc8ddff;
+--baby-pink: #ffafccff;
+--icy-blue: #bde0feff;
+--sky-blue: #a2d2ffff;
+--white: #fff;
+--black: #000;
+}
+
+body, html {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+#scroll-container {
+    height: 400vh; /* Esto genera el espacio para scrollear */
+    width: 100%;
+    position: relative;
+    pointer-events: none; /* Permite hacer click en las secciones */
+}
+
+body {
+    background: linear-gradient(140deg, var(--icy-blue)20%, var(--pastel-petal) 100%);
+    color: var(--white);
+    text-shadow: 4px 4px 0px var(--baby-pink);
+}
+
+section {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    font-size: 48px;
+    top: 0px;
+    left: 0px;
+}
+
+.mask {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#imgp {
+    position: absolute;
+    left: -20%; /* 8% */
+    width: 15%;
+    transform: rotate(5deg);
+    opacity: 0;
+    z-index: 2;
+}
+
+#imgp2 {
+    position: absolute;
+    right: -20%; /* 8% */
+    width: 15%;
+    transform: rotate(-5deg);
+    opacity: 0;
+    z-index: 2;
+}
+
+img {
+    width: 12%;
+    opacity: 0;
+    position: absolute;
+    z-index: 1;
+}
+
+p {
+    font-size: 32px;
+}
+
+
+
+/* RESPONSIVE PARA MÓVILES */
+
+/* Tablets y móviles grandes (landscape) */
+@media (max-width: 1024px) {
+    section {
+        font-size: 36px;
+    }
+    
+    p {
+        font-size: 24px;
+        width: 85% !important;
+        padding: 0 30px;
+    }
+}
+
+/* Tablets portrait y móviles grandes */
+@media (max-width: 768px) {
+    #scroll-container {
+    height: 500vh; /* Esto genera el espacio para scrollear */
+    
+}
+
+    section {
+        font-size: 20px;
+    }
+    
+    h1 {
+        font-size: 32px;
+    }
+    
+    p {
+        font-size: 16px;
+        width: 95%;
+        padding: 0 10px;
+        margin: 4px 0px;
+    }
+    
+    #imgp {
+        width: 35%;
+        transform: translateX(-50%) rotate(-2deg);
+    }
+    
+    #imgp2 {
+        width: 35%;
+        transform: translateX(50%) rotate(6deg);
+    }
+    
+    img {
+        width: 25%;
+    }
+
+    #img5 {
+        transform: rotate(354deg);
+    }
+    #img6 {
+        transform: rotate(-20deg);
+    }
+
+    #mobile {
+        width: fit-content !important;
+    }
+    
+    #page3 p {
+        font-size: 13px;
+    }
+    
+    #finalimg {
+        width: 60% !important;
+    }
+}
